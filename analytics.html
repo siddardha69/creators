@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREATO — Creator Analytics</title>
+  <meta name="description" content="View playful, neo-brutalist charts, weekly growth, audience activity, and fun insights.">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="page-container">
+    <!-- GLOBAL NAVBAR -->
+    <header class="brutal-header">
+      <div class="navbar-container">
+        <a href="index.html" class="logo">
+          <span>CREATO</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="ideas.html">Ideas</a></li>
+          <li><a href="analytics.html" class="active">Analytics</a></li>
+          <li><a href="community.html">Community</a></li>
+          <li><a href="dashboard.html" class="brutal-btn btn-sm" style="margin-left: 1rem;">Join Now</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="analytics-layout">
+      <!-- HEADER -->
+      <div class="section-header">
+        <div>
+          <span class="section-title-doodle">📈 Weird Science</span>
+          <h1 style="font-size: 3rem;">Creator Analytics</h1>
+          <p style="margin: 0; color: rgba(0,0,0,0.7);">Your numbers look loud! Keep up the chaos.</p>
+        </div>
+        <button class="brutal-btn btn-green" onclick="alert('PDF report exported! (Or it would be if we believed in paper docs)')">
+          📤 Export Report
+        </button>
+      </div>
+
+      <!-- MAIN LAYOUT -->
+      <div class="analytics-grid">
+        <!-- Main stats and graphs panel -->
+        <div class="analytics-main-panel">
+          
+          <!-- Performance Cards -->
+          <div class="perf-cards-container">
+            <!-- views -->
+            <div class="brutal-card perf-card bg-yellow">
+              <span class="perf-card-title">Views</span>
+              <span class="perf-card-value">1.2M</span>
+              <span class="perf-card-change up">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="18 15 12 9 6 15"/>
+                </svg>
+                +24.3%
+              </span>
+            </div>
+            <!-- followers -->
+            <div class="brutal-card perf-card bg-blue">
+              <span class="perf-card-title">Followers</span>
+              <span class="perf-card-value">89.4K</span>
+              <span class="perf-card-change up">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="18 15 12 9 6 15"/>
+                </svg>
+                +8.1%
+              </span>
+            </div>
+            <!-- engagement -->
+            <div class="brutal-card perf-card bg-green">
+              <span class="perf-card-title">Engagement</span>
+              <span class="perf-card-value">12.8%</span>
+              <span class="perf-card-change up">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="18 15 12 9 6 15"/>
+                </svg>
+                +3.2%
+              </span>
+            </div>
+            <!-- revenue -->
+            <div class="brutal-card perf-card bg-red" style="color: white;">
+              <span class="perf-card-title" style="color: rgba(255,255,255,0.8);">Est. Revenue</span>
+              <span class="perf-card-value">$4,280</span>
+              <span class="perf-card-change down" style="color: #ffd400;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+                -1.4%
+              </span>
+            </div>
+          </div>
+
+          <!-- Charts -->
+          <!-- Graph 1: Weekly growth graph -->
+          <div class="brutal-card chart-card">
+            <h3 style="font-family: var(--font-title); font-size: 1.5rem; margin-bottom: 0.5rem;">📈 Weekly Growth Graph</h3>
+            <span class="brutal-badge bg-blue" style="margin-bottom: 1rem;">Total Views Over Time</span>
+            <div class="chart-wrapper">
+              <canvas id="weeklyGrowthChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Graph 2 & 3 row -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            <!-- Content performance -->
+            <div class="brutal-card chart-card">
+              <h3 style="font-family: var(--font-title); font-size: 1.3rem;">📊 Platform Reach</h3>
+              <span class="brutal-badge bg-yellow" style="margin-bottom: 1rem;">Views by Format</span>
+              <div class="chart-wrapper" style="height: 250px;">
+                <canvas id="contentPerfChart"></canvas>
+              </div>
+            </div>
+
+            <!-- Audience activity -->
+            <div class="brutal-card chart-card">
+              <h3 style="font-family: var(--font-title); font-size: 1.3rem;">🕒 Audience Activity</h3>
+              <span class="brutal-badge bg-green" style="margin-bottom: 1rem;">Active Times</span>
+              <div class="chart-wrapper" style="height: 250px;">
+                <canvas id="audienceActivityChart"></canvas>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Insights Sidebar -->
+        <aside class="insights-sidebar">
+          <div class="doodle-note" style="transform: rotate(0deg); background-color: var(--white); border: var(--border);">
+            <h3 style="font-family: var(--font-title); border-bottom: var(--border-thin); padding-bottom: 0.5rem; margin-bottom: 1rem;">🎯 Fun Insights</h3>
+            
+            <!-- Insight 1: Speech bubble -->
+            <div class="insight-bubble-item">
+              <div class="speech-bubble" style="background-color: var(--yellow);">
+                <p style="margin: 0; font-family: var(--font-body); font-weight: 700;">"Your audience loves late-night chaos. Posts at 11 PM perform best!"</p>
+              </div>
+              <div class="comic-character">
+                <div class="character-avatar">
+                  <svg viewBox="0 0 100 100" width="100%" height="100%">
+                    <circle cx="50" cy="50" r="45" fill="var(--blue)" />
+                    <rect x="35" y="35" width="30" height="30" rx="6" fill="black" />
+                    <circle cx="45" cy="45" r="4" fill="white" />
+                    <circle cx="55" cy="45" r="4" fill="white" />
+                    <path d="M40 55 Q50 65 60 55" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="character-name">Stats Wizard</span>
+              </div>
+            </div>
+
+            <!-- Insight 2: Speech bubble -->
+            <div class="insight-bubble-item" style="margin-top: 2rem;">
+              <div class="speech-bubble" style="background-color: var(--green);">
+                <p style="margin: 0; font-family: var(--font-body); font-weight: 700;">"Reels outperform your text posts by 43%. Switch to camera mode!"</p>
+              </div>
+              <div class="comic-character">
+                <div class="character-avatar">
+                  <svg viewBox="0 0 100 100" width="100%" height="100%">
+                    <circle cx="50" cy="50" r="45" fill="var(--red)" />
+                    <circle cx="50" cy="45" r="20" fill="var(--yellow)" stroke="black" stroke-width="2"/>
+                    <circle cx="45" cy="42" r="3" fill="black" />
+                    <circle cx="55" cy="42" r="3" fill="black" />
+                    <path d="M42 55 Q50 48 58 55" fill="none" stroke="black" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="character-name">Clips Bot</span>
+              </div>
+            </div>
+
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer class="brutal-footer">
+      <div class="footer-container">
+        <div class="footer-info">
+          <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+            <span>CREATO</span>
+          </a>
+          <p>"Create weird. Grow loud." The notebook where plans actually become content.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="ideas.html">Idea Wall</a></li>
+            <li><a href="analytics.html">Analytics</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" class="social-icon-btn" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="black" stroke-width="2" fill="none"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="black" stroke-width="2"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="black" stroke-width="2"/>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CREATO. All rights reserved to creative chaos.</p>
+        <span class="funny-footer-text">"Made with caffeine and unfinished drafts."</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- SCRIPT TO RENDER PLAYFUL NEO-BRUTALIST CHARTS -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Global configuration overrides for Neo-Brutalist look
+      Chart.defaults.font.family = "'Space Grotesk', sans-serif";
+      Chart.defaults.font.size = 12;
+      Chart.defaults.font.weight = 'bold';
+      Chart.defaults.color = '#000000';
+      Chart.defaults.plugins.legend.labels.boxWidth = 15;
+      Chart.defaults.plugins.legend.labels.padding = 15;
+
+      // Chart 1: Weekly Growth
+      const ctxWeekly = document.getElementById('weeklyGrowthChart').getContext('2d');
+      new Chart(ctxWeekly, {
+        type: 'line',
+        data: {
+          labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+          datasets: [{
+            label: 'Views',
+            data: [12000, 19000, 32000, 25000, 45000, 58000, 72000],
+            borderColor: '#000000',
+            borderWidth: 4,
+            backgroundColor: 'rgba(117, 175, 255, 0.2)', // Light blue
+            pointBackgroundColor: '#FFD400',
+            pointBorderColor: '#000000',
+            pointBorderWidth: 3,
+            pointRadius: 8,
+            pointHoverRadius: 10,
+            lineTension: 0, // Perfectly straight lines (no curves) for brutality
+            fill: true
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: {
+              grid: {
+                color: '#000000',
+                lineWidth: 1
+              },
+              border: {
+                width: 3,
+                color: '#000000'
+              }
+            },
+            x: {
+              grid: {
+                display: false
+              },
+              border: {
+                width: 3,
+                color: '#000000'
+              }
+            }
+          }
+        }
+      });
+
+      // Chart 2: Platform Reach
+      const ctxContent = document.getElementById('contentPerfChart').getContext('2d');
+      new Chart(ctxContent, {
+        type: 'bar',
+        data: {
+          labels: ['Reels', 'Videos', 'Threads', 'Blogs'],
+          datasets: [{
+            label: 'Weekly Reach',
+            data: [42000, 28000, 18000, 9000],
+            backgroundColor: ['#FF5A5A', '#FFD400', '#75AFFF', '#8FD46E'],
+            borderColor: '#000000',
+            borderWidth: 4,
+            borderRadius: 5,
+            borderSkipped: false
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false // Hide legend to match doodle style
+            }
+          },
+          scales: {
+            y: {
+              grid: {
+                color: '#000000',
+                lineWidth: 1
+              },
+              border: {
+                width: 3,
+                color: '#000000'
+              }
+            },
+            x: {
+              grid: {
+                display: false
+              },
+              border: {
+                width: 3,
+                color: '#000000'
+              }
+            }
+          }
+        }
+      });
+
+      // Chart 3: Audience Activity
+      const ctxAudience = document.getElementById('audienceActivityChart').getContext('2d');
+      new Chart(ctxAudience, {
+        type: 'doughnut',
+        data: {
+          labels: ['Morning', 'Afternoon', 'Late Night', 'Mid Day'],
+          datasets: [{
+            data: [15, 25, 43, 17],
+            backgroundColor: ['#75AFFF', '#FFD400', '#FF5A5A', '#8FD46E'],
+            borderColor: '#000000',
+            borderWidth: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'right'
+            }
+          }
+        }
+      });
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

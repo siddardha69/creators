@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREATO — Content Dashboard</title>
+  <meta name="description" content="Manage your creative schedule, drafts, progress, and platforms in the CREATO dashboard.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page-container">
+    <!-- GLOBAL NAVBAR -->
+    <header class="brutal-header">
+      <div class="navbar-container">
+        <a href="index.html" class="logo">
+          <span>CREATO</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html" class="active">Dashboard</a></li>
+          <li><a href="ideas.html">Ideas</a></li>
+          <li><a href="analytics.html">Analytics</a></li>
+          <li><a href="community.html">Community</a></li>
+          <li><a href="dashboard.html" class="brutal-btn btn-sm" style="margin-left: 1rem;">Join Now</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- DASHBOARD LAYOUT -->
+    <div class="dashboard-layout">
+      <!-- SIDEBAR -->
+      <aside class="dashboard-sidebar">
+        <div class="sidebar-nav">
+          <a href="dashboard.html" class="sidebar-link active">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.5">
+              <rect x="3" y="3" width="7" height="9"/>
+              <rect x="14" y="3" width="7" height="5"/>
+              <rect x="14" y="12" width="7" height="9"/>
+              <rect x="3" y="16" width="7" height="5"/>
+            </svg>
+            Dashboard
+          </a>
+          <a href="ideas.html" class="sidebar-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.5">
+              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+              <path d="M12 8v8M8 12h8"/>
+            </svg>
+            Ideas
+          </a>
+          <a href="#" class="sidebar-link" onclick="alert('Schedule Calendar feature coming soon! Focus on creation first.'); return false;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.5">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            Schedule
+          </a>
+          <a href="analytics.html" class="sidebar-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.5">
+              <line x1="18" y1="20" x2="18" y2="10"/>
+              <line x1="12" y1="20" x2="12" y2="4"/>
+              <line x1="6" y1="20" x2="6" y2="14"/>
+            </svg>
+            Analytics
+          </a>
+          <a href="community.html" class="sidebar-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.5">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/>
+            </svg>
+            Community
+          </a>
+        </div>
+        
+        <!-- Sidebar Sticky Note -->
+        <div class="doodle-note" style="margin-top: 2rem; background-color: var(--yellow);">
+          <div class="pin-graphic"></div>
+          <p style="margin-bottom: 0;">"Post the thing before overthinking."</p>
+        </div>
+      </aside>
+
+      <!-- MAIN AREA -->
+      <main class="dashboard-main">
+        <div class="dashboard-header-row">
+          <div>
+            <h1 style="font-size: 2.8rem; line-height: 1.1;">Playground Board 🚀</h1>
+            <p style="margin: 0; color: rgba(0,0,0,0.7);">Click cards to toggle completion progress instantly!</p>
+          </div>
+          <button class="brutal-btn btn-yellow" onclick="alert('Feature to add custom task is unlocked on Pro! Keep writing weird ideas.')">
+            + New Content Task
+          </button>
+        </div>
+
+        <!-- content cards grid -->
+        <div class="content-grid">
+          <!-- Card 1: Instagram Reel -->
+          <div class="brutal-card content-card">
+            <div class="content-card-top">
+              <div class="content-icon" style="background-color: var(--red);">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </div>
+              <span class="brutal-badge bg-blue">IN PROGRESS</span>
+            </div>
+            
+            <div>
+              <span style="font-size: 0.85rem; font-weight: 700; color: rgba(0,0,0,0.5);">INSTAGRAM REEL</span>
+              <h3 class="content-card-title">10 AI Tools I secretly use to edit fast</h3>
+            </div>
+
+            <div>
+              <div class="content-progress-container">
+                <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 0.85rem; margin-bottom: 5px;">
+                  <span>Task Completion</span>
+                  <span>40%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-progress="40" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div class="content-card-footer">
+                <span>📅 Due: June 18</span>
+                <span class="brutal-badge bg-yellow" style="font-size: 0.75rem; box-shadow: 1px 1px 0 #000;">Reels</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: YouTube Video -->
+          <div class="brutal-card content-card">
+            <div class="content-card-top">
+              <div class="content-icon" style="background-color: var(--yellow);">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                  <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                  <polygon points="9.75 15.02 15.5 11.75 9.75 8.48"/>
+                </svg>
+              </div>
+              <span class="brutal-badge bg-green">DONE</span>
+            </div>
+            
+            <div>
+              <span style="font-size: 0.85rem; font-weight: 700; color: rgba(0,0,0,0.5);">YOUTUBE VIDEO</span>
+              <h3 class="content-card-title">Why content creators burn out in 2026</h3>
+            </div>
+
+            <div>
+              <div class="content-progress-container">
+                <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 0.85rem; margin-bottom: 5px;">
+                  <span>Task Completion</span>
+                  <span>100%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-progress="100" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div class="content-card-footer">
+                <span>📅 Due: June 15</span>
+                <span class="brutal-badge bg-red" style="font-size: 0.75rem; box-shadow: 1px 1px 0 #000; color: #fff;">Video</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Twitter Thread -->
+          <div class="brutal-card content-card">
+            <div class="content-card-top">
+              <div class="content-icon" style="background-color: var(--blue);">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                  <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                </svg>
+              </div>
+              <span class="brutal-badge bg-blue">IN PROGRESS</span>
+            </div>
+            
+            <div>
+              <span style="font-size: 0.85rem; font-weight: 700; color: rgba(0,0,0,0.5);">TWITTER THREAD</span>
+              <h3 class="content-card-title">30-day challenge lessons (10K new followers)</h3>
+            </div>
+
+            <div>
+              <div class="content-progress-container">
+                <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 0.85rem; margin-bottom: 5px;">
+                  <span>Task Completion</span>
+                  <span>75%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-progress="75" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div class="content-card-footer">
+                <span>📅 Due: June 20</span>
+                <span class="brutal-badge bg-blue" style="font-size: 0.75rem; box-shadow: 1px 1px 0 #000;">Twitter</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Newsletter -->
+          <div class="brutal-card content-card">
+            <div class="content-card-top">
+              <div class="content-icon" style="background-color: var(--green);">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <span class="brutal-badge bg-blue">IN PROGRESS</span>
+            </div>
+            
+            <div>
+              <span style="font-size: 0.85rem; font-weight: 700; color: rgba(0,0,0,0.5);">NEWSLETTER</span>
+              <h3 class="content-card-title">Behind the scenes of building my team</h3>
+            </div>
+
+            <div>
+              <div class="content-progress-container">
+                <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 0.85rem; margin-bottom: 5px;">
+                  <span>Task Completion</span>
+                  <span>15%</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" data-progress="15" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div class="content-card-footer">
+                <span>📅 Due: June 25</span>
+                <span class="brutal-badge bg-purple" style="font-size: 0.75rem; box-shadow: 1px 1px 0 #000;">Substack</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- GLOBAL FOOTER -->
+    <footer class="brutal-footer">
+      <div class="footer-container">
+        <div class="footer-info">
+          <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+            <span>CREATO</span>
+          </a>
+          <p>"Create weird. Grow loud." The notebook where plans actually become content.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="ideas.html">Idea Wall</a></li>
+            <li><a href="analytics.html">Analytics</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" class="social-icon-btn" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="black" stroke-width="2" fill="none"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="black" stroke-width="2"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="black" stroke-width="2"/>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CREATO. All rights reserved to creative chaos.</p>
+        <span class="funny-footer-text">"Made with caffeine and unfinished drafts."</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

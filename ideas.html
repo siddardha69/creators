@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREATO — Idea Wall</title>
+  <meta name="description" content="A chaotic board of sticky notes and creative ideas to draft, filter, and search.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page-container">
+    <!-- GLOBAL NAVBAR -->
+    <header class="brutal-header">
+      <div class="navbar-container">
+        <a href="index.html" class="logo">
+          <span>CREATO</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="ideas.html" class="active">Ideas</a></li>
+          <li><a href="analytics.html">Analytics</a></li>
+          <li><a href="community.html">Community</a></li>
+          <li><a href="dashboard.html" class="brutal-btn btn-sm" style="margin-left: 1rem;">Join Now</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="ideas-layout">
+      <!-- HEADER -->
+      <div class="section-header">
+        <div>
+          <span class="section-title-doodle">📌 Pinboard Chaos</span>
+          <h1 style="font-size: 3rem;">Creative Idea Wall</h1>
+          <p style="margin: 0; color: rgba(0,0,0,0.7);">Filter tags, search keywords, or save your favorites!</p>
+        </div>
+        <button class="brutal-btn btn-red" onclick="const title = prompt('Enter a weird idea title:'); if(title){ alert('Idea added to your local draft wall!'); }">
+          + Add Sticky Note
+        </button>
+      </div>
+
+      <!-- FILTER & SEARCH BAR -->
+      <div class="filter-bar brutal-card" style="background-color: var(--white); padding: 1rem;">
+        <div class="filter-buttons">
+          <button class="brutal-btn btn-sm btn-yellow active filter-btn" data-category="all">All Ideas</button>
+          <button class="brutal-btn btn-sm btn-white filter-btn" data-category="youtube">📹 YouTube</button>
+          <button class="brutal-btn btn-sm btn-white filter-btn" data-category="twitter">🐦 Twitter</button>
+          <button class="brutal-btn btn-sm btn-white filter-btn" data-category="newsletter">✉️ Newsletter</button>
+          <button class="brutal-btn btn-sm btn-white filter-btn" data-category="podcast">🎙️ Podcast</button>
+        </div>
+        <div class="search-container">
+          <input type="text" id="idea-search" class="brutal-input" placeholder="Search scribbles..." style="box-shadow: 3px 3px 0 var(--black); font-size: 0.9rem; padding: 0.6rem 1rem;">
+        </div>
+      </div>
+
+      <!-- MASONRY GRID -->
+      <div class="ideas-masonry">
+        <!-- Idea 1 -->
+        <div class="idea-note bg-yellow" data-category="youtube">
+          <div class="pin-graphic"></div>
+          <div class="idea-note-header">
+            <span>📹 YouTube</span>
+            <span class="favorite-icon">☆</span>
+          </div>
+          <p>"Why creators burn out: The algorithmic treadmill analysis."</p>
+          <div class="idea-note-footer">
+            <span>📅 June 12</span>
+            <span class="brutal-badge" style="font-family: var(--font-body); font-size: 0.75rem; background-color: var(--white);">Hot Take</span>
+          </div>
+        </div>
+
+        <!-- Idea 2 -->
+        <div class="idea-note bg-blue" data-category="twitter">
+          <div class="pin-graphic"></div>
+          <div class="idea-note-header">
+            <span>🐦 Twitter</span>
+            <span class="favorite-icon">☆</span>
+          </div>
+          <p>"AI tools I secretly use: Tools that don't sound like generic robotic garbage."</p>
+          <div class="idea-note-footer">
+            <span>📅 June 14</span>
+            <span class="brutal-badge" style="font-family: var(--font-body); font-size: 0.75rem; background-color: var(--white);">Listicle</span>
+          </div>
+        </div>
+
+        <!-- Idea 3 -->
+        <div class="idea-note bg-red" data-category="youtube">
+          <div class="pin-graphic" style="background-color: var(--yellow);"></div>
+          <div class="idea-note-header" style="color: white;">
+            <span>📹 Video Challenge</span>
+            <span class="favorite-icon" style="color: white;">☆</span>
+          </div>
+          <p style="color: white;">"30-day challenge: Posting animations drawn in MS Paint only."</p>
+          <div class="idea-note-footer">
+            <span>📅 June 15</span>
+            <span class="brutal-badge" style="font-family: var(--font-body); font-size: 0.75rem; background-color: var(--white); color: black;">Stunt</span>
+          </div>
+        </div>
+
+        <!-- Idea 4 -->
+        <div class="idea-note bg-green" data-category="newsletter">
+          <div class="pin-graphic"></div>
+          <div class="idea-note-header">
+            <span>✉️ Substack</span>
+            <span class="favorite-icon">☆</span>
+          </div>
+          <p>"Behind the scenes: The chaotic drafts folder I never published."</p>
+          <div class="idea-note-footer">
+            <span>📅 June 16</span>
+            <span class="brutal-badge" style="font-family: var(--font-body); font-size: 0.75rem; background-color: var(--white);">Personal</span>
+          </div>
+        </div>
+
+        <!-- Idea 5 -->
+        <div class="idea-note bg-purple" data-category="podcast">
+          <div class="pin-graphic"></div>
+          <div class="idea-note-header">
+            <span>🎙️ Podcast</span>
+            <span class="favorite-icon">☆</span>
+          </div>
+          <p>"Interview with a creator who deleted their 1M sub channel."</p>
+          <div class="idea-note-footer">
+            <span>📅 June 18</span>
+            <span class="brutal-badge" style="font-family: var(--font-body); font-size: 0.75rem; background-color: var(--white);">Interview</span>
+          </div>
+        </div>
+
+        <!-- Idea 6 -->
+        <div class="idea-note bg-orange" data-category="twitter">
+          <div class="pin-graphic"></div>
+          <div class="idea-note-header">
+            <span>🐦 Twitter</span>
+            <span class="favorite-icon">☆</span>
+          </div>
+          <p>"Web design is too clean now. Let's make ugly buttons great again."</p>
+          <div class="idea-note-footer">
+            <span>📅 June 19</span>
+            <span class="brutal-badge" style="font-family: var(--font-body); font-size: 0.75rem; background-color: var(--white);">Design</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer class="brutal-footer">
+      <div class="footer-container">
+        <div class="footer-info">
+          <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+            <span>CREATO</span>
+          </a>
+          <p>"Create weird. Grow loud." The notebook where plans actually become content.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="ideas.html">Idea Wall</a></li>
+            <li><a href="analytics.html">Analytics</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" class="social-icon-btn" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="black" stroke-width="2" fill="none"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="black" stroke-width="2"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="black" stroke-width="2"/>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CREATO. All rights reserved to creative chaos.</p>
+        <span class="funny-footer-text">"Made with caffeine and unfinished drafts."</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

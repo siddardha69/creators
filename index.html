@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREATO — Create weird. Grow loud.</title>
+  <meta name="description" content="Manage your creative ideas, content dashboard, analytics, and collaborations in one chaotic notebook.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page-container">
+    <!-- GLOBAL NAVBAR -->
+    <header class="brutal-header">
+      <div class="navbar-container">
+        <a href="index.html" class="logo">
+          <span>CREATO</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="ideas.html">Ideas</a></li>
+          <li><a href="analytics.html">Analytics</a></li>
+          <li><a href="community.html">Community</a></li>
+          <li><a href="dashboard.html" class="brutal-btn btn-sm" style="margin-left: 1rem;">Join Now</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero-section">
+        <div class="hero-container">
+          <div class="hero-content">
+            <span class="hero-tagline">🎨 Welcome to the Chaos</span>
+            <h1 class="hero-title">Turn random ideas into internet gold.</h1>
+            <p class="hero-description">
+              Stop overthinking your content. CREATO is the playful, notebook-style command center for weird creators who want to grow loud, manage templates, track metrics, and co-create.
+            </p>
+            <div class="hero-ctas">
+              <a href="dashboard.html" class="brutal-btn btn-lg btn-red">Start Creating</a>
+              <a href="community.html" class="brutal-btn btn-lg btn-white">Explore Creators</a>
+            </div>
+          </div>
+
+          <!-- Hero Illustration with Floating Shapes -->
+          <div class="hero-illustration-container">
+            <!-- Floating Shapes -->
+            <div class="floating-shape shape-star">
+              <svg viewBox="0 0 50 50" width="50" height="50" fill="var(--yellow)" stroke="black" stroke-width="3">
+                <polygon points="25,1 32,18 50,21 37,34 40,50 25,41 10,50 13,34 0,21 18,18" />
+              </svg>
+            </div>
+            <div class="floating-shape shape-arrow">
+              <svg viewBox="0 0 50 50" width="60" height="60" fill="none" stroke="var(--red)" stroke-width="4">
+                <path d="M5 25 L45 25 M30 10 L45 25 L30 40" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="floating-shape shape-circle"></div>
+            <div class="floating-shape shape-sticky doodle-note" style="width: 150px; background-color: var(--blue);">
+              <span>💡 Post before you think!</span>
+            </div>
+
+            <!-- Main Neo-Brutalist Illustration -->
+            <div class="hero-canvas">
+              <div class="canvas-header" style="display: flex; justify-content: space-between; align-items: center; border-bottom: var(--border-thin); padding-bottom: 0.8rem; margin-bottom: 1rem;">
+                <div style="display: flex; gap: 5px;">
+                  <span style="width: 12px; height: 12px; border-radius: 50%; background-color: var(--red); border: 1px solid #000;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 50%; background-color: var(--yellow); border: 1px solid #000;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 50%; background-color: var(--green); border: 1px solid #000;"></span>
+                </div>
+                <span class="brutal-badge bg-green">Live Stats</span>
+              </div>
+              
+              <!-- Custom Creator SVG Vector -->
+              <svg viewBox="0 0 400 300" width="100%" height="auto" style="overflow: visible;">
+                <!-- Face/Head outline -->
+                <circle cx="200" cy="140" r="75" fill="var(--blue)" stroke="black" stroke-width="4" />
+                <!-- Quirky Sunglasses -->
+                <rect x="140" y="115" width="50" height="40" rx="10" fill="var(--black)" stroke="black" stroke-width="4"/>
+                <rect x="210" y="115" width="50" height="40" rx="10" fill="var(--black)" stroke="black" stroke-width="4"/>
+                <line x1="190" y1="130" x2="210" y2="130" stroke="black" stroke-width="4" />
+                <path d="M150 125 L160 135 M220 125 L230 135" stroke="var(--white)" stroke-width="3" stroke-linecap="round"/>
+                <!-- Mouth -->
+                <path d="M175 180 Q200 205 225 180" fill="none" stroke="black" stroke-width="4" stroke-linecap="round" />
+                <!-- Hair (Doodles style) -->
+                <path d="M130 110 C110 80 140 60 160 80 C180 50 210 50 230 80 C250 60 280 80 270 120" fill="none" stroke="black" stroke-width="4" stroke-linecap="round"/>
+                
+                <!-- Floating Bubble 1: Likes -->
+                <g transform="translate(40, 50)">
+                  <rect width="90" height="40" rx="10" fill="var(--yellow)" stroke="black" stroke-width="3" />
+                  <text x="12" y="25" font-family="'Space Grotesk', sans-serif" font-weight="bold" font-size="14">❤️ +4.2K</text>
+                </g>
+                
+                <!-- Floating Bubble 2: Comments -->
+                <g transform="translate(260, 200)">
+                  <rect width="110" height="45" rx="10" fill="var(--red)" stroke="black" stroke-width="3" />
+                  <text x="12" y="28" font-family="'Space Grotesk', sans-serif" font-weight="bold" font-size="13" fill="white">💬 "Love this!"</text>
+                </g>
+
+                <!-- Floating Bubble 3: Idea Card -->
+                <g transform="translate(30, 200)">
+                  <rect width="100" height="50" rx="8" fill="var(--green)" stroke="black" stroke-width="3" />
+                  <text x="10" y="30" font-family="'Space Grotesk', sans-serif" font-weight="bold" font-size="12">🧠 Video Idea</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATS SECTION -->
+      <section class="stats-section">
+        <div class="stats-container">
+          <!-- Card 1 -->
+          <div class="brutal-card stat-card bg-white">
+            <div class="stat-icon" style="background-color: var(--yellow);">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <div class="stat-number" data-target="120" data-suffix="K+">+0K+</div>
+            <div class="stat-label">Posts Created</div>
+          </div>
+          <!-- Card 2 -->
+          <div class="brutal-card stat-card bg-white">
+            <div class="stat-icon" style="background-color: var(--red);">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.5">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 10v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div class="stat-number" data-target="89" data-suffix="K">0K</div>
+            <div class="stat-label">Active Creators</div>
+          </div>
+          <!-- Card 3 -->
+          <div class="brutal-card stat-card bg-white">
+            <div class="stat-icon" style="background-color: var(--blue);">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.5">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <div class="stat-number" data-target="2" data-suffix="M">0M</div>
+            <div class="stat-label">Audience Reached</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED CREATORS SECTION -->
+      <section class="featured-section">
+        <div class="section-header">
+          <div>
+            <span class="section-title-doodle">⚡ Wall of Fame</span>
+            <h2 style="font-size: 3rem;">Featured Creators</h2>
+          </div>
+          <a href="community.html" class="brutal-btn btn-blue">Meet All Creators</a>
+        </div>
+
+        <div class="featured-grid">
+          <!-- Creator 1 -->
+          <div class="brutal-card creator-card">
+            <div class="creator-card-header">
+              <div class="creator-avatar-container" style="background-color: var(--yellow);">
+                <!-- Quirky Vector Avatar inside SVG -->
+                <svg viewBox="0 0 100 100" width="100%" height="100%">
+                  <circle cx="50" cy="50" r="45" fill="var(--yellow)" />
+                  <circle cx="50" cy="45" r="25" fill="var(--red)" stroke="black" stroke-width="3"/>
+                  <rect x="42" y="38" width="16" height="8" rx="3" fill="black" />
+                  <path d="M40 65 Q50 75 60 65" fill="none" stroke="black" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="creator-name">Max Wild</h3>
+                <span class="brutal-badge bg-yellow">Tech Chaos</span>
+              </div>
+            </div>
+            <p>Coding absurd applications to see if they break the web. Full-time compiler breaker.</p>
+            <div class="creator-stats">
+              <span>👥 450K Followers</span>
+              <span>🔥 98 Engagement</span>
+            </div>
+            <div class="creator-badges">
+              <span class="brutal-badge">🎥 YouTube</span>
+              <span class="brutal-badge">💻 Github</span>
+              <span class="brutal-badge">👾 Indie dev</span>
+            </div>
+            <a href="community.html" class="brutal-btn btn-sm btn-white" style="margin-top: auto;">View Profile</a>
+          </div>
+
+          <!-- Creator 2 -->
+          <div class="brutal-card creator-card">
+            <div class="creator-card-header">
+              <div class="creator-avatar-container" style="background-color: var(--green);">
+                <svg viewBox="0 0 100 100" width="100%" height="100%">
+                  <circle cx="50" cy="50" r="45" fill="var(--green)" />
+                  <circle cx="50" cy="45" r="25" fill="var(--blue)" stroke="black" stroke-width="3"/>
+                  <path d="M38 42 L46 42 M54 42 L62 42" stroke="black" stroke-width="4" stroke-linecap="round" />
+                  <path d="M42 62 Q50 50 58 62" fill="none" stroke="black" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="creator-name">Luna Pixel</h3>
+                <span class="brutal-badge bg-blue">Retro Design</span>
+              </div>
+            </div>
+            <p>Bringing back neon borders, weird isometric illustrations, and early 2000s web vibes.</p>
+            <div class="creator-stats">
+              <span>👥 124K Followers</span>
+              <span>🔥 87 Engagement</span>
+            </div>
+            <div class="creator-badges">
+              <span class="brutal-badge">🎨 Figma</span>
+              <span class="brutal-badge">📸 Instagram</span>
+              <span class="brutal-badge">✏️ Doodles</span>
+            </div>
+            <a href="community.html" class="brutal-btn btn-sm btn-white" style="margin-top: auto;">View Profile</a>
+          </div>
+
+          <!-- Creator 3 -->
+          <div class="brutal-card creator-card">
+            <div class="creator-card-header">
+              <div class="creator-avatar-container" style="background-color: var(--red);">
+                <svg viewBox="0 0 100 100" width="100%" height="100%">
+                  <circle cx="50" cy="50" r="45" fill="var(--red)" />
+                  <circle cx="50" cy="45" r="25" fill="var(--yellow)" stroke="black" stroke-width="3"/>
+                  <circle cx="43" cy="42" r="3" fill="black" />
+                  <circle cx="57" cy="42" r="3" fill="black" />
+                  <path d="M40 60 Q50 70 60 60" fill="none" stroke="black" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="creator-name">Sora Pen</h3>
+                <span class="brutal-badge bg-red">Micro-fiction</span>
+              </div>
+            </div>
+            <p>Writing complete stories in under 280 characters. Master of brief suspense and caffeine.</p>
+            <div class="creator-stats">
+              <span>👥 89K Followers</span>
+              <span>🔥 92 Engagement</span>
+            </div>
+            <div class="creator-badges">
+              <span class="brutal-badge">✍️ Substack</span>
+              <span class="brutal-badge">🐦 Twitter</span>
+              <span class="brutal-badge">📘 Fiction</span>
+            </div>
+            <a href="community.html" class="brutal-btn btn-sm btn-white" style="margin-top: auto;">View Profile</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer class="brutal-footer">
+      <div class="footer-container">
+        <div class="footer-info">
+          <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+            <span>CREATO</span>
+          </a>
+          <p>"Create weird. Grow loud." The notebook where plans actually become content.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="ideas.html">Idea Wall</a></li>
+            <li><a href="analytics.html">Analytics</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" class="social-icon-btn" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="black" stroke-width="2" fill="none"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="black" stroke-width="2"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="black" stroke-width="2"/>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CREATO. All rights reserved to creative chaos.</p>
+        <span class="funny-footer-text">"Made with caffeine and unfinished drafts."</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
